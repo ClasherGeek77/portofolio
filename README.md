@@ -1,6 +1,6 @@
 # portofolio
 
-The source of my portfolio site: https://clashergeek77.github.io/portofolio/
+The source of my portfolio site: https://teddy.lioner.my.id/
 
 Ted, QA lead and automation engineer. I turn software developers into product engineers who test their own work. Open to work from 8 December 2026.
 
